@@ -1,0 +1,21 @@
+{
+  "_description": "Acceptance criteria for HPLC batch QC. Edit to match your method.",
+
+  "calibration": {
+    "r_squared":   { "min": 0.995, "label": "R² ≥ 0.995" },
+    "lod":         { "max": null,  "label": "LOD (N/A)" },
+    "loq":         { "max": null,  "label": "LOQ (N/A)" }
+  },
+
+  "qc": {
+    "area_rsd_pct":     { "max": 2.0,  "label": "Area %RSD ≤ 2.0%" },
+    "amount_rsd_pct":   { "max": 2.0,  "label": "Amount %RSD ≤ 2.0%" },
+    "rt_range_min":     { "max": 0.05, "label": "RT Shift ≤ 0.05 min" },
+    "rt_rsd_pct":       { "max": 1.0,  "label": "RT %RSD ≤ 1.0%" }
+  },
+
+  "batch_consistency": {
+    "cross_batch_amount_rsd_pct": { "max": 5.0,  "label": "Cross-batch Amount %RSD ≤ 5.0%" },
+    "cross_batch_rt_rsd_pct":     { "max": 2.0,  "label": "Cross-batch RT %RSD ≤ 2.0%" }
+  }
+}
